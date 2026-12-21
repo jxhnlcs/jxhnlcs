@@ -2,9 +2,9 @@
   
 ### Hello I'm, John Lucas! :handshake:
 
-🏢 I work as a software developer at Capgemini
+🏢 I work as a software enginner at Capgemini
 
-🌱 I'm currently studying Java, SpringBoot, Terraform, AWS Services & IA
+🌱 I'm currently exploring AI engineering: Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI agents & prompt engineering
 
 🌎 **Languages:** 🇧🇷 Portuguese (Native) | 🇺🇸 English (B2)
 
