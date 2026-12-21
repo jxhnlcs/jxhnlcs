@@ -2,7 +2,7 @@
   
 ### Hello I'm, John Lucas! :handshake:
 
-🏢 I work as a software enginner at Capgemini
+🏢 I work as a Full Stack Software Engineer at Capgemini
 
 🌱 I'm currently exploring AI engineering: Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI agents & prompt engineering
 
